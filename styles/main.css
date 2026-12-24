@@ -7,3 +7,18 @@
     align-items: center;
     gap: .5rem;
 }
+
+.main-container header div{
+    margin-top: 1.5rem;
+    margin-bottom: 4rem;
+
+    & h3{
+        font: var(--title-secondary);
+        color: var(--text-primary);
+        margin-bottom: .5rem;
+    }
+    & p{
+        font: var(--text);
+        color: var(--text-secondary);
+    }
+}

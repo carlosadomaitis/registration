@@ -25,6 +25,7 @@
     --heading3: 700 1.25rem/1.20 var(--font-family);
     --heading4: 700 1rem/1.2 var(--font-family);
     --title: 600 2.5rem/1.25 var(--font-family);
+    --title-secondary: 600 1.5rem/1.25 var(--font-family);
     --text: 400 1rem/1.5 var(--font-family);
 }
 

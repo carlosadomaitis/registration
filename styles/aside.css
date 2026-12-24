@@ -16,5 +16,6 @@
     & p{
         font: var(--text);
         margin-bottom: 2rem;
+        color: var(--text-secondary);
     }
 }
