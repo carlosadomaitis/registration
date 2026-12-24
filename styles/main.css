@@ -1,0 +1,9 @@
+.main-container{
+    padding: 4rem;
+}
+
+#voltar{
+    display: flex;
+    align-items: center;
+    gap: .5rem;
+}
