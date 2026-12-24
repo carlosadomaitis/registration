@@ -1,0 +1,20 @@
+.aside-container{
+    height: 100vh;
+    background-color: #FEE7D6;
+    padding: 4rem;
+
+
+    & h1{
+        font: var(--title);
+        margin-block: .5rem;
+
+        & span{
+            color: var(--text-highlight)
+        }
+    }
+
+    & p{
+        font: var(--text);
+        margin-bottom: 2rem;
+    }
+}
