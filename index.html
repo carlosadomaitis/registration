@@ -33,6 +33,47 @@
                     </div>
                 </header>
 
+                <form enctype="multipart/form-data">
+                    <fieldset class="child-info">
+                        <legend>Informações da criança</legend>
+                        
+                        <div class="input-wrapper">
+                            <label>Nome completo
+                                <input type="text" name="fullname">
+                            </label>
+                        </div>
+                        
+                        <div class="input-wrapper">
+                            <label>Data de nascimento
+                                <input type="date" name="birth" lang="pt-BR">
+                            </label>
+                        </div>
+                        
+                        <div class="select-wrapper">
+                            <label>Sexo
+                                <select name="gender">
+                                    <option value="female">Feminino</option>
+                                    <option value="male">Masculino</option>
+                                    <option value="na">Prefiro não responder</option>
+                                </select>
+                            </label>
+                        </div>
+                        
+                        <div class="textarea-wrapper">
+                            <label>Informações médicas
+                                <textarea name="medical-info" cols="30" rows="10"></textarea>
+                            </label>
+                        </div>
+                        
+                        <div class="droparea-wrapper">
+                            <input type="file" name="birth-file">
+                            <img src="assets/icons/cloud-upload.svg" alt="">
+                            <p>Clique aqui para selecionar arquivos</p>
+                        </div>
+
+                    </fieldset>    
+                </form>
+                    
             </div>
         </main>
         <aside>

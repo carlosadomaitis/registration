@@ -1,7 +1,8 @@
 .aside-container{
-    height: 100vh;
+    
     background-color: #FEE7D6;
-    padding: 4rem;
+    padding-inline: 4rem;
+    padding-top: 4rem;
 
 
     & h1{

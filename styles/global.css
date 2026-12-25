@@ -32,4 +32,5 @@
 body{
     font-family: var(--font-family);
     background-color: var(--surface-primary);
+    overflow: hidden;
 }
