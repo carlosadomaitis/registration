@@ -1,4 +1,4 @@
-@import url(/styles/fields/index.css);
+@import url(fields/index.css);
 
 fieldset{
     border: none;
@@ -9,4 +9,14 @@ fieldset{
 legend{
     margin-bottom: 1.5rem;
     font: 600 1rem/1.25 var(--font-family)
+}
+
+label{
+    font: 400 0.875rem/1.4 var(--font-family);
+    color: var(--text-secondary);
+}
+
+input, select, textarea{
+    border: 1px solid var(--stroke-default);
+    border-radius: .5rem;
 }
