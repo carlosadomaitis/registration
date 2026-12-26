@@ -3,6 +3,7 @@
     background-color: #FEE7D6;
     padding-inline: 4rem;
     padding-top: 4rem;
+    overflow: hidden;
 
 
     & h1{
