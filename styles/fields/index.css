@@ -44,3 +44,13 @@
         }
     }
 }
+
+.droparea-wrapper div:hover{
+    background-color: var(--surface-secondary);
+    & img{
+        content: url(../../assets/icons/cloud-upload-hover.svg);
+    }
+    & p{
+        color: var(--text-tertiary);
+    }
+}
