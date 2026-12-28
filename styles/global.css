@@ -34,3 +34,16 @@ body{
     background-color: var(--surface-primary);
     overflow: hidden;
 }
+
+.flex{
+    display: flex;
+    gap: 1.25rem;
+    
+    & .flex1{
+        flex: 1;
+    }
+
+    & .flex2{
+        flex: 2;
+    }
+}

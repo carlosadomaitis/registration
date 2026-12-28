@@ -25,15 +25,29 @@ input, select, textarea{
     margin-bottom: 3rem;
 }
 
-.flex{
-    display: flex;
-    gap: 1.25rem;
-    
-    & .flex1{
-        flex: 1;
+.adress{
+    margin-bottom: 4rem;
+}
+
+.guardian-info .input-wrapper{
+    & small{
+        font: 400 0.875rem/1.4 var(--font-family);
+        color: #78716C;
     }
 
-    & .flex2{
-        flex: 2;
+    & span{
+        display: none;
+        
+        & p{
+            font: 400 0.875rem/1.4 var(--font-family);
+            color: var(--semantic-error);
+            padding-top: 2px;
+        }
     }
+}
+
+.guardian-info .input-wrapper input:user-invalid + span{
+    display: flex;
+    align-items: center;
+    gap: 0.25rem;
 }
