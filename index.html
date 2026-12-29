@@ -3,13 +3,16 @@
 <head>
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
+    
     <link rel="stylesheet" href="styles/index.css">
     
     <link href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
     
     <title>Formulário de Matrícula</title>
     
@@ -123,18 +126,67 @@
                     <fieldset class="registration-options">
                         <legend>Opções de matrícula</legend>
                         <p>Selecione o turno de estudo</p>
-                        <div class="radio-option">
-                            <img src="assets/icons/empty-circle.svg" alt="">
-                            <img src="assets/icons/sun-cloud-02.svg" alt="">
-                            <label for="shift">Manhã</label>
-                            <input type="radio" name="shift" id="shift" value="morning">
+
+                        <div class="radio-wrapper">
+                            <div class="radio-wrapper1">
+                                <img src="assets/icons/empty-circle.svg" alt="" class="check-circle">
+                                <img src="assets/icons/sun-cloud-02.svg" alt="" class="icon">
+                                <label for="shift">Manhã</label>
+                                <input type="radio" name="shift" id="shift" value="morning">
+                            </div>
+                            
+                            <div class="radio-wrapper1">
+                                <img src="assets/icons/empty-circle.svg" alt="" class="check-circle">
+                                <img src="assets/icons/sun-02.svg" alt="" class="icon">
+                                <label for="shift">Tarde</label>
+                                <input type="radio" name="shift" id="shift" value="evening">
+                            </div>
                         </div>
 
-                        <div class="radio-option">
-                            <img src="assets/icons/empty-circle.svg" alt="">
-                            <img src="assets/icons/sun-02.svg" alt="">
-                            <label for="shift">Tarde</label>
-                            <input type="radio" name="shift" id="shift" value="evening">
+                        <p>Em qual esporte você gostaria de inscrever seu filho?</p>
+
+                        <div class="radio-wrapper">
+                            <div class="radio-wrapper2">
+                                <img src="assets/icons/empty-circle.svg" alt="" class="check-circle">
+                                <img src="assets/icons/football.svg" alt="" class="icon">
+                                <label for="sport">Futebol</label>
+                                <input type="radio" name="sport" id="sport" value="football">
+                            </div>
+                            
+                            <div class="radio-wrapper2">
+                                <img src="assets/icons/empty-circle.svg" alt="" class="check-circle">
+                                <img src="assets/icons/basketball-02.svg" alt="" class="icon">
+                                <label for="sport">Basquete</label>
+                                <input type="radio" name="sport" id="sport" value="basketball">
+                            </div>
+
+                            <div class="radio-wrapper2">
+                                <img src="assets/icons/empty-circle.svg" alt="" class="check-circle">
+                                <img src="assets/icons/swimming.svg" alt="" class="icon">
+                                <label for="sport">Natação</label>
+                                <input type="radio" name="sport" id="sport" value="swimming">
+                            </div>
+                            
+                            <div class="radio-wrapper2">
+                                <img src="assets/icons/empty-circle.svg" alt="" class="check-circle">
+                                <img src="assets/icons/yoga-02.svg" alt="" class="icon">
+                                <label for="sport">Yoga</label>
+                                <input type="radio" name="sport" id="sport" value="Yoga">
+                            </div>
+
+                            <div class="radio-wrapper2">
+                                <img src="assets/icons/empty-circle.svg" alt="" class="check-circle">
+                                <img src="assets/icons/volleyball.svg" alt="" class="icon">
+                                <label for="sport">Volley</label>
+                                <input type="radio" name="sport" id="sport" value="volleyball">
+                            </div>
+                            
+                            <div class="radio-wrapper2">
+                                <img src="assets/icons/empty-circle.svg" alt="" class="check-circle">
+                                <img src="assets/icons/boxing-glove-01.svg" alt="" class="icon">
+                                <label for="sport">Boxe</label>
+                                <input type="radio" name="sport" id="sport" value="boxing">
+                            </div>
                         </div>
                     </fieldset>
                 </form>

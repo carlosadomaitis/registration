@@ -29,6 +29,10 @@ input, select, textarea{
     margin-bottom: 4rem;
 }
 
+.guardian-info{
+    margin-bottom: 3rem;
+}
+
 .guardian-info .input-wrapper{
     & small{
         font: 400 0.875rem/1.4 var(--font-family);
@@ -52,3 +56,102 @@ input, select, textarea{
     gap: 0.25rem;
 }
 
+.registration-options .radio-wrapper{
+    display: flex;
+    flex-wrap: wrap;
+    gap: 1.5rem;
+
+    & .radio-wrapper1{
+        display: flex;
+        flex-direction: column;
+        border: solid 1px;
+        border-color: var(--stroke-default);
+        border-radius: .5rem;
+        width: 16rem;
+        height: 8rem;
+        position: relative;
+        justify-content: center;
+        align-items: center;
+        
+
+        & .check-circle{
+            position: absolute;
+            left: .5rem;
+            top: .5rem
+        }
+
+        & input{
+            width: 100%;
+            height: 100%;
+            opacity: 0;
+            position: absolute;
+        }
+
+        & label{
+            font: var(--font-radio);
+            color: #000000;
+        }
+
+
+    }
+}
+
+.registration-options p{
+    font: var(--text);
+    color: var(--text-secondary);
+    margin-top: 1.25rem;
+}
+
+.registration-options .radio-wrapper .radio-wrapper1:has(input:checked){
+    border-color: var(--stroke-highlight);
+    .check-circle{
+        content: url(/assets/icons/checkmark-circle-01.svg);
+    }
+}
+
+.registration-options .radio-wrapper{
+    display: flex;
+    gap: 1.5rem;
+
+    & .radio-wrapper2{
+        display: flex;
+        flex-direction: column;
+        border: solid 1px;
+        border-color: var(--stroke-default);
+        border-radius: .5rem;
+        width: 7.5rem;
+        height: 8rem;
+        position: relative;
+        justify-content: center;
+        align-items: center;
+        
+
+        & .check-circle{
+            position: absolute;
+            left: .5rem;
+            top: .5rem
+        }
+
+        & input{
+            width: 100%;
+            height: 100%;
+            opacity: 0;
+            position: absolute;
+        }
+
+        & label{
+            font: var(--font-radio);
+            color: #000000;
+        }
+
+
+    }
+}
+
+.registration-options .radio-wrapper .radio-wrapper2:has(input:checked){
+    border-color: var(--stroke-highlight);
+
+    & .check-circle{
+        content: url(/assets/icons/checkmark-circle-01.svg);
+    }
+}
