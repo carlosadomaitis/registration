@@ -155,3 +155,17 @@ input, select, textarea{
         content: url(/assets/icons/checkmark-circle-01.svg);
     }
 }
+
+.registration-options .radio-wrapper .radio-wrapper1:has(input:not(:checked):hover){
+    border-color: var(--stroke-highlight);
+    .check-circle{
+        content: url(/assets/icons/circle-hover.svg);
+    }
+}
+
+.registration-options .radio-wrapper .radio-wrapper2:has(input:not(:checked):hover){
+    border-color: var(--stroke-highlight);
+    .check-circle{
+        content: url(/assets/icons/circle-hover.svg);
+    }
+}
