@@ -1,0 +1,35 @@
+.action-wrapper{
+    display: flex;
+    gap: 1rem;
+    margin-top: 4rem;
+
+    & .btn-secondary{
+        all: unset;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        width: 11rem;
+        height: 3rem;
+        border: 1px solid;
+        border-color: var(--text-highlight);
+        border-radius: .5rem;
+        font: var(--font-button);
+        color: var(--text-highlight);
+        margin-left: auto;
+    }
+
+    & .btn-primary{
+        all: unset;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        width: 11rem;
+        height: 3rem;
+        border: 1px solid;
+        border-color: var(--text-highlight);
+        border-radius: .5rem;
+        font: var(--font-button);
+        color: #FFFFFF;
+        background-color: var(--brand-dark);
+    }
+}

@@ -27,6 +27,7 @@
     --title: 600 2.5rem/1.25 var(--font-family);
     --title-secondary: 600 1.5rem/1.25 var(--font-family);
     --text: 400 1rem/1.5 var(--font-family);
+    --font-button: 500 1rem/1.5 var(--font-family);
 
     --font-radio: 500 1rem/1.5 "Montserrat";
 }
