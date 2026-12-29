@@ -169,3 +169,40 @@ input, select, textarea{
         content: url(/assets/icons/circle-hover.svg);
     }
 }
+
+.terms-wrapper{
+    display: flex;
+    position: relative;
+    margin-top: 3rem;
+    align-items: flex-start;
+    gap: .75rem;
+
+    & img{
+        width: 1.5rem;
+        height: 1.5rem;
+    }
+
+    & input{
+        position: absolute;
+        width: 1.5rem;
+        height: 1.5rem;
+        opacity: 0;
+    }
+
+    & label{
+        font: var(--text);
+        color: var(--text-secondary);
+
+        & span{
+            color: var(--text-highlight);
+        }
+    }
+}
+
+.terms-wrapper:has(input:not(:checked):hover) img{
+    content: url(/assets/icons/square-hover.svg);
+}
+
+.terms-wrapper:has(input:checked) img{
+    content: url(/assets/icons/square-checked.svg);
+}
